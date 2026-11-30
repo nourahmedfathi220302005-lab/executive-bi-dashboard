@@ -3,7 +3,7 @@
 An interactive Business Intelligence dashboard built with **Streamlit** and **Plotly** to explore retail sales, profit margin, and OLAP multidimensional views (*Slice & Dice* and *Roll-up / Drill-down*).
 
 ## Live Links
-- **Live Deployment URL:** `https://YOUR-APP-NAME.streamlit.app`
+- **Live Deployment URL:** `[https://executive-bi-dashboard-ep5ewqhygysio66rk5ivmt.streamlit.app]`
 - **GitHub Repository:** `https://github.com/nourahmedfathi220302005-lab/executive-bi-dashboard`
 
 ## Key Features
